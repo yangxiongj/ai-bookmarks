@@ -1,0 +1,18 @@
+{
+  "name": "ai-bookmarks",
+  "version": "1.0.0",
+  "description": "AI 书签管理工具 - 解析、分类、检测书签",
+  "scripts": {
+    "parse": "node parse_bookmarks.js",
+    "check": "node check_urls.js",
+    "categorize": "node categorize_bookmarks.js",
+    "export": "node export_bookmarks.js",
+    "all": "node parse_bookmarks.js && node check_urls.js && node categorize_bookmarks.js && node export_bookmarks.js"
+  },
+  "keywords": ["bookmarks", "ai", "categorize"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
